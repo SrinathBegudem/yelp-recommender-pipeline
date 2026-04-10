@@ -1,0 +1,9 @@
+# core dependencies
+pyspark==3.1.2
+xgboost==1.4.2
+scikit-learn==0.24.2
+numpy==1.19.5
+pandas==1.2.4
+
+# testing
+pytest==7.1.2

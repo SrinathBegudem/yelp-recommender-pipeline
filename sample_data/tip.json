@@ -1,0 +1,4 @@
+{"user_id": "U1", "business_id": "B1", "text": "Great pizza!", "likes": 3}
+{"user_id": "U1", "business_id": "B1", "text": "Always fresh.", "likes": 2}
+{"user_id": "U3", "business_id": "B1", "text": "Best in town.", "likes": 5}
+{"user_id": "U2", "business_id": "B2", "text": "Quick service.", "likes": 1}

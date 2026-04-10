@@ -1,0 +1,5 @@
+{"review_id": "R1", "user_id": "U1", "business_id": "B1", "stars": 4.0, "useful": 2, "funny": 0, "cool": 1}
+{"review_id": "R2", "user_id": "U2", "business_id": "B2", "stars": 3.0, "useful": 1, "funny": 0, "cool": 0}
+{"review_id": "R3", "user_id": "U3", "business_id": "B1", "stars": 5.0, "useful": 5, "funny": 2, "cool": 3}
+{"review_id": "R4", "user_id": "U1", "business_id": "B3", "stars": 2.0, "useful": 0, "funny": 1, "cool": 0}
+{"review_id": "R5", "user_id": "U4", "business_id": "B2", "stars": 4.5, "useful": 1, "funny": 0, "cool": 1}

@@ -1,0 +1,4 @@
+{"business_id": "B1", "stars": 4.1, "review_count": 500, "is_open": 1, "categories": "Pizza,Italian,Restaurants", "attributes": {"RestaurantsPriceRange2": "2", "WiFi": "free", "OutdoorSeating": "True"}}
+{"business_id": "B2", "stars": 3.8, "review_count": 200, "is_open": 1, "categories": "Burgers,Fast Food,Restaurants", "attributes": {"RestaurantsPriceRange2": "1", "DriveThru": "True"}}
+{"business_id": "B3", "stars": 4.5, "review_count": 100, "is_open": 1, "categories": "Sushi,Japanese,Restaurants", "attributes": {"RestaurantsPriceRange2": "3", "WiFi": "paid", "Reservations": "True"}}
+{"business_id": "B4", "stars": 3.2, "review_count": 50, "is_open": 0, "categories": "Coffee,Cafes", "attributes": {"RestaurantsPriceRange2": "1"}}

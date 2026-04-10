@@ -1,0 +1,6 @@
+{"photo_id": "P1", "business_id": "B1", "label": "food"}
+{"photo_id": "P2", "business_id": "B1", "label": "inside"}
+{"photo_id": "P3", "business_id": "B1", "label": "outside"}
+{"photo_id": "P4", "business_id": "B2", "label": "food"}
+{"photo_id": "P5", "business_id": "B3", "label": "food"}
+{"photo_id": "P6", "business_id": "B3", "label": "menu"}
